@@ -1,6 +1,4 @@
-
-      
-       <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -265,6 +263,69 @@
     .gallery-item.dead-edition { background-color: #f4f4f6; border: 2px solid #b0b3b8; }
     .gallery-item.dead-edition img { border-color: #7f8c8d; }
     .gallery-item.dead-edition .gallery-item-title { color: #4a4d52; font-weight: 700; }
+    .tiktok-section {
+      margin-top: 28px;
+      padding: 22px 20px;
+      background: linear-gradient(135deg, #161823 0%, #222634 100%);
+      border-radius: 16px;
+      border: 2px solid #25f4ee;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+      color: #ffffff;
+    }
+    .tiktok-section h2 {
+      margin: 0 0 6px;
+      font-size: 1.3rem;
+      letter-spacing: 0.5px;
+      color: #ffffff;
+      text-shadow: -1.5px 0 #25f4ee, 1.5px 0 #fe2c55;
+    }
+    .tiktok-section p {
+      margin: 0 0 16px;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+    }
+    .tiktok-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .tiktok-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #1f2330;
+      border: 1px solid #333a4d;
+      border-left: 4px solid #fe2c55;
+      border-radius: 10px;
+      padding: 12px 16px;
+      text-decoration: none;
+      color: #ffffff;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .tiktok-btn:hover {
+      transform: translateY(-2px);
+      border-color: #25f4ee;
+    }
+    .tiktok-user { text-align: left; }
+    .tiktok-handle {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: #25f4ee;
+    }
+    .tiktok-role {
+      font-size: 0.82rem;
+      color: #cbd5e1;
+      margin-top: 2px;
+    }
+    .tiktok-badge {
+      background-color: #fe2c55;
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 20px;
+      flex-shrink: 0;
+    }
     @media (max-width: 540px) {
       .brother-card { flex-direction: column; text-align: center; }
       .brother-card img { width: 100%; max-width: 240px; }
@@ -466,6 +527,49 @@
           </div>
         </div>
       </div>
+
+      <div class="tiktok-section">
+        <h2>🎵 FOLLOW THE TUSH MEME CREATORS</h2>
+        <p>Support the official creators behind the Tush Lore Universe on TikTok!</p>
+        <div class="tiktok-list">
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="tiktok-btn">
+            <div class="tiktok-user">
+              <div class="tiktok-handle">@xxfrench_friesxxalt</div>
+              <div class="tiktok-role">Răzvan (Chuck J Birdsman) — Main Creator</div>
+            </div>
+            <span class="tiktok-badge">Follow ↗</span>
+          </a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="tiktok-btn">
+            <div class="tiktok-user">
+              <div class="tiktok-handle">@dahook5000yt</div>
+              <div class="tiktok-role">Tush Co-Creator #2, he was the one to find Gush</div>
+            </div>
+            <span class="tiktok-badge">Follow ↗</span>
+          </a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="tiktok-btn">
+            <div class="tiktok-user">
+              <div class="tiktok-handle">@3478dtd</div>
+              <div class="tiktok-role">Tush Co-Creator #3, he once touched Dush's leg</div>
+            </div>
+            <span class="tiktok-badge">Follow ↗</span>
+          </a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="tiktok-btn">
+            <div class="tiktok-user">
+              <div class="tiktok-handle">@maxifyy0</div>
+              <div class="tiktok-role">Tush Co-Creator #4, he is a funny and chill guy</div>
+            </div>
+            <span class="tiktok-badge">Follow ↗</span>
+          </a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="tiktok-btn">
+            <div class="tiktok-user">
+              <div class="tiktok-handle">@tush.biggest.fan</div>
+              <div class="tiktok-role">Tush Co-Creator #5, dahook5000yt's alt</div>
+            </div>
+            <span class="tiktok-badge">Follow ↗</span>
+          </a>
+        </div>
+      </div>
+
     </div>
     <div class="footer">
       Tush, Tush², Dush, Crepus, Lush 👻 & Gush (R.I.P.) Meme Archive • Created by Răzvan (Chuck J Birdsman) 👑
@@ -473,9 +577,9 @@
   </div>
   <script>
     const quotes = [
-      '"Tu știai că nectarinele au vitamina C?"',
-      '"Tu știai că fructul dragonui este aproape de imposibil de gasit in romania?"',
-      '"Hey did you know that Kurt Cobain died in the year of 1994? It\'s pretty sad that he died"'
+      "Tu știai că nectarinele au vitamina C?",
+      "Tu știai că fructul dragonui este aproape de imposibil de gasit in romania?",
+      "Hey did you know that Kurt Cobain died in the year of 1994? It's pretty sad that he died"
     ];
     let currentIndex = 0;
     function newFact() {
